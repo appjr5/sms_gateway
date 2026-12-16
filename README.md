@@ -2,7 +2,7 @@
 
 SMS gateway with a provider layer, templates with approval, reply links and order confirmation.
 
-Full user guide: [docs/SMS_GATEWAY_GUIDE.md](docs/SMS_GATEWAY_GUIDE.md)
+Full documentation: [INSTRUCTIONS.md](INSTRUCTIONS.md)
 
 ### Installation
 
